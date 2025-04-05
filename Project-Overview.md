@@ -1,59 +1,75 @@
-Welcome to the final-project-BhaktiRamani wiki!
+# Welcome to the `final-project-BhaktiRamani` Wiki! 🚀
 
+## 📘 Overview
+**(TBD)**: Provide a clear overview of your project, including its goals and motivation. Include at least one block diagram showing all hardware components and how they interact.
 
+---
 
-Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+## 🛠️ Target Build System
+**Build System**: `Buildroot`
 
-Target Build System
-Buildroot
+---
 
-Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
-Raspberry Pi 0/4
+## 💻 Hardware Platform
+**(TBD)**: Specify the exact hardware you plan to use (e.g., Raspberry Pi Zero, Pi 4, etc.) and how you plan to support it with Buildroot.  
+Include documentation links if the board is not already in the list of [Supported Hardware](https://buildroot.org/downloads/manual/manual.html#_supported_boards).
 
+**Current Plan**: Raspberry Pi Zero / Pi 4
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+**(TBD)**: Mention how many boards you want to borrow or whether you’ll source them yourself.
 
-Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
-I2C Display Driver(Reference) : https://github.com/sweetpi/python-i2c-lcd/blob/master/lcddriver.py
-https://youtu.be/GQ1XwFWA2Nw?si=2M6taEdWguaz0g-F
+---
 
+## 🔓 Open Source Projects Used
+**(TBD)**: List any open source components you plan to integrate outside of standard Buildroot/Yocto packages.
 
+- I2C Display Driver (Reference):  
+  [`lcddriver.py`](https://github.com/sweetpi/python-i2c-lcd/blob/master/lcddriver.py)  
+  [YouTube Demo](https://youtu.be/GQ1XwFWA2Nw?si=2M6taEdWguaz0g-F)
 
-Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+---
 
-New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-- Use Python with Buildroot and how to configure it
-- Simple Server with Basic UI using Python/Flask
-- GPIO Usage 
+## 📚 Previously Discussed Content
+**(TBD)**: Note if you're using any content or components from earlier assignments or lectures.  
+Example: `aesdsocket`, `aesdchar`, or others.
 
-Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+---
 
-Source Code Organization
-TBD: Modify the content below:
+## 🆕 New Content
+**(TBD)**: What new concepts or implementations are being introduced in this project?
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+- Integrating Python with Buildroot
+- Configuring a Python/Flask Web Server
+- GPIO control from userspace
 
-ApplicationX code will be hosted in in a repository at [TBD]
+---
 
-We request X additional repositories for application Y and Z.
+## 🧩 Shared Material
+**(TBD)**: List any reused material from other coursework or older projects (your own or classmates').
 
-Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+---
 
+## 🗂️ Source Code Organization
+**(TBD)**: Modify the structure as needed.
 
-Team project members:
-TBD: list members. List high level role in the project for each member
-Krish Shah
-Bhakti Ramani
+- Buildroot/Yocto repository: [Link Pending]
+- Application X code repo: [Link Pending]
+- Requesting X additional repos for applications Y and Z.
 
-Schedule Page
-TBD: Include link to shared schedule wiki page below.
+---
 
+## 👥 Group Overview
+*This section is only needed for group projects.*
+
+**Team Members**:
+- **Krish Shah** – (TBD: Role)
+- **Bhakti Ramani** – (TBD: Role)
+
+---
+
+## 📅 Schedule Page
+**(TBD)**: Link to your shared project schedule wiki page: [Schedule](TBD)
+
+---
 
 
