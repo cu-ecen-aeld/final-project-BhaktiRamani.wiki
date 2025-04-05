@@ -1,16 +1,15 @@
-# Welcome to the `final-project-BhaktiRamani` Wiki! 🚀
 
-## 📘 Overview
+## Project Overview
 **(TBD)**: Provide a clear overview of your project, including its goals and motivation. Include at least one block diagram showing all hardware components and how they interact.
 
 ---
 
-## 🛠️ Target Build System
+##  Target Build System
 **Build System**: `Buildroot`
 
 ---
 
-## 💻 Hardware Platform
+##  Hardware Platform
 **(TBD)**: Specify the exact hardware you plan to use (e.g., Raspberry Pi Zero, Pi 4, etc.) and how you plan to support it with Buildroot.  
 Include documentation links if the board is not already in the list of [Supported Hardware](https://buildroot.org/downloads/manual/manual.html#_supported_boards).
 
@@ -20,7 +19,7 @@ Include documentation links if the board is not already in the list of [Supporte
 
 ---
 
-## 🔓 Open Source Projects Used
+##  Open Source Projects Used
 **(TBD)**: List any open source components you plan to integrate outside of standard Buildroot/Yocto packages.
 
 - I2C Display Driver (Reference):  
@@ -29,13 +28,13 @@ Include documentation links if the board is not already in the list of [Supporte
 
 ---
 
-## 📚 Previously Discussed Content
+##  Previously Discussed Content
 **(TBD)**: Note if you're using any content or components from earlier assignments or lectures.  
 Example: `aesdsocket`, `aesdchar`, or others.
 
 ---
 
-## 🆕 New Content
+##  New Content
 **(TBD)**: What new concepts or implementations are being introduced in this project?
 
 - Integrating Python with Buildroot
@@ -44,12 +43,12 @@ Example: `aesdsocket`, `aesdchar`, or others.
 
 ---
 
-## 🧩 Shared Material
+##  Shared Material
 **(TBD)**: List any reused material from other coursework or older projects (your own or classmates').
 
 ---
 
-## 🗂️ Source Code Organization
+##  Source Code Organization
 **(TBD)**: Modify the structure as needed.
 
 - Buildroot/Yocto repository: [Link Pending]
@@ -58,7 +57,7 @@ Example: `aesdsocket`, `aesdchar`, or others.
 
 ---
 
-## 👥 Group Overview
+##  Group Overview
 *This section is only needed for group projects.*
 
 **Team Members**:
@@ -67,7 +66,7 @@ Example: `aesdsocket`, `aesdchar`, or others.
 
 ---
 
-## 📅 Schedule Page
+##  Schedule Page
 **(TBD)**: Link to your shared project schedule wiki page: [Schedule](TBD)
 
 ---
