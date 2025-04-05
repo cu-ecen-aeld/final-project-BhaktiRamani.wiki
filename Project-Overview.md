@@ -1,63 +1,59 @@
 Welcome to the final-project-BhaktiRamani wiki!
 
-Build System : 
+
+
+Overview
+TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+
+Target Build System
 Buildroot
 
-
 Hardware Platform
-Describes the hardware platform and, if not a currently supported platform, includes detail about how the platform can be supported by the selected target build system.
+TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
 Raspberry Pi 0/4
 
 
+TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
-
-Open Source Projects
-Lists open source projects to be used or states that no projects are planned to be used. Also a link for each open source referenced
-I2C Display Driver : https://github.com/sweetpi/python-i2c-lcd/blob/master/lcddriver.py
+Open Source Projects Used
+TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+I2C Display Driver(Reference) : https://github.com/sweetpi/python-i2c-lcd/blob/master/lcddriver.py
 https://youtu.be/GQ1XwFWA2Nw?si=2M6taEdWguaz0g-F
 
 
-Previous Content
-Includes a description of previous lecture and/or assignment content intended to be used with the project, or a statement that previous assignment content will not be used.
 
-
-
+Previously Discussed Content
+TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 
 New Content
-Includes an overview of how/if the project will include content not yet discussed in the course.
+TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 - Use Python with Buildroot and how to configure it
 - Simple Server with Basic UI using Python/Flask
 - GPIO Usage 
 
+Shared Material
+TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+
+Source Code Organization
+TBD: Modify the content below:
+
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in in a repository at [TBD]
+
+We request X additional repositories for application Y and Z.
+
+Group Overview
+TBD: Fill in this section for group projects, delete it for individual projects
 
 
-Shared material
-Details any portion of the project leveraged from other coursework or using components from previous semesters implemented by yourself or others.
-
-
-
-Source Organization
-Includes links to each repository associated with the project, including build system and implementation source code for each component.
-
-
-Team Members
-Includes the name of each team member and high level role of each project member in the project (group submissions only).
+Team project members:
+TBD: list members. List high level role in the project for each member
 Krish Shah
 Bhakti Ramani
 
-
-Schedule Link
-Includes a link to a shared schedule page
-
-
-Student Issues
-The student has at least one issue assigned for the upcoming sprint
-
-
- Project Goals and Motivation
-Includes at least one diagram relevant to the overall project design which, at minimum, identifies the associated hardware and details connectivity
+Schedule Page
+TBD: Include link to shared schedule wiki page below.
 
 
 
-Blockers Identified
-Any blockers relevant to the student issue are identified and linked. This includes issues blocked by the student's issue and issues which are blocking the student's issue.
