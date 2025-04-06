@@ -6,6 +6,7 @@ The timing value entered is processed by the Python backend and displayed both o
 
 The entire Linux system, including required packages and Python dependencies, is cross-compiled and built into a minimal root filesystem using Buildroot, tailored specifically for the target hardware.
 
+![System Diagram](../Diagram.png)
 ---
 
 ##  Target Build System
@@ -27,13 +28,13 @@ The entire Linux system, including required packages and Python dependencies, is
 ##  Open Source Projects Used
 <!-- **(TBD)**: List any open source components you plan to integrate outside of standard Buildroot/Yocto packages. -->
 - Flask : https://flask.palletsprojects.com/en/stable/ 
--  ! If another Python web framework is used (e.g., FastAPI, Bottle), its official documentation link will be listed here.
+-  ! If any other open source tools/projects are used, they will be listed in this section
 ---
 
 ##  Previously Discussed Content
 <!-- **(TBD)**: Note if you're using any content or components from earlier assignments or lectures.  
 Example: `aesdsocket`, `aesdchar`, or others. -->
-- Buildroot Assignment and previously discussed content related Buildroot
+- Buildroot content discussed in class
 
 ---
 
@@ -73,7 +74,7 @@ Example: `aesdsocket`, `aesdchar`, or others. -->
 ---
 
 ##  Schedule Page
-Link to your shared project schedule wiki page: [https://github.com/users/krish0706/projects/1/views/1?groupedBy%5BcolumnId%5D=181898577]
+Link to your shared project schedule wiki page : [Schedule Page](https://github.com/users/krish0706/projects/1/views/1?groupedBy%5BcolumnId%5D=181898577)
 
 ---
 
