@@ -59,7 +59,7 @@ Example: `aesdsocket`, `aesdchar`, or others. -->
 
 - [Buildroot repository](https://github.com/cu-ecen-aeld/final-project-krish0706)
 - [Hardware Drivers ](https://github.com/BhaktiRamani/Final_Project_Pomodaro_Hardware_Drivers) for Display and Buzzer
-- Python Server[] using Flask framework
+- [Python Server](https://github.com/krish0706/final-project-pomodoro-server) using Flask framework
 
 ---
 
