@@ -6,7 +6,8 @@ The timing value entered is processed by the Python backend and displayed both o
 
 The entire Linux system, including required packages and Python dependencies, is cross-compiled and built into a minimal root filesystem using Buildroot, tailored specifically for the target hardware.
 
-![alt text](../final-project-BhaktiRamani/Flow_Diagram.png)
+
+![System Diagram](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/blob/main/Flow_Diagram.png)
 ---
 
 ##  Target Build System
