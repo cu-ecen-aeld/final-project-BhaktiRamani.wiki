@@ -17,7 +17,6 @@ The entire Linux system, including required packages and Python dependencies, is
 ##  Hardware Platform
 <!-- **(TBD)**: Specify the exact hardware you plan to use (e.g., Raspberry Pi Zero, Pi 4, etc.) and how you plan to support it with Buildroot.   -->
 <!-- Include documentation links if the board is not already in the list of [Supported Hardware](https://buildroot.org/downloads/manual/manual.html#_supported_boards). -->
-
 - Raspberry Pi 4B from Estore x 2
 - 16x2 Display (Personal)
 - Buzzer (Personal)
