@@ -18,8 +18,9 @@ The entire Linux system, including required packages and Python dependencies, is
 <!-- **(TBD)**: Specify the exact hardware you plan to use (e.g., Raspberry Pi Zero, Pi 4, etc.) and how you plan to support it with Buildroot.   -->
 <!-- Include documentation links if the board is not already in the list of [Supported Hardware](https://buildroot.org/downloads/manual/manual.html#_supported_boards). -->
 
-- Raspberry Pi Zero / Pi 4 from Estore
-- 16x2 Display
+- Raspberry Pi 4B from Estore x 2
+- 16x2 Display (Personal)
+- Buzzer (Personal)
 <!-- 
 **(TBD)**: Mention how many boards you want to borrow or whether you’ll source them yourself. -->
 
