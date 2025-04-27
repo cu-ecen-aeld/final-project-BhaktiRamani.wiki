@@ -29,7 +29,9 @@ The entire Linux system, including required packages and Python dependencies, is
 ##  Open Source Projects Used
 <!-- **(TBD)**: List any open source components you plan to integrate outside of standard Buildroot/Yocto packages. -->
 - Flask : https://flask.palletsprojects.com/en/stable/ 
--  ! If any other open source tools/projects are used, they will be listed in this section
+- Gunicorn: https://gunicorn.org/
+- Rpi GPIO: https://pypi.org/project/RPi.GPIO/
+- Setuptools: https://pypi.org/project/setuptools/
 ---
 
 ##  Previously Discussed Content
