@@ -75,7 +75,7 @@ Example: `aesdsocket`, `aesdchar`, or others. -->
 ---
 
 ##  Schedule Page
-Link to your shared project schedule wiki page : [Schedule Page](https://github.com/users/krish0706/projects/1/views/1?groupedBy%5BcolumnId%5D=181898577)
+[Schedule Page](https://github.com/users/krish0706/projects/1/views/1?groupedBy%5BcolumnId%5D=181898577)
 
 ---
 
