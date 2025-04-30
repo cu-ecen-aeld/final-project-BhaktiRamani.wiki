@@ -86,5 +86,8 @@ Example: `aesdsocket`, `aesdchar`, or others. -->
 - Dual Input Support: Allow users to configure the timer duration through either the web-based GUI or the hardware keypad for greater flexibility.
 ---
 
+## Student Final Project Demo Videos
+[Krish Shah](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/wiki/Krish's-Final-Project-Video)
+
 
 
