@@ -70,6 +70,7 @@ Combining **web development (Flask, HTML/CSS)** with hardware control was a majo
 
 ---
 
+
 ## Features
 
 - ⏱️ Customizable focus and break intervals via web GUI  
