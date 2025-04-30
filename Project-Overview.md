@@ -87,8 +87,8 @@ Example: `aesdsocket`, `aesdchar`, or others. -->
 ---
 
 ## Student Final Project Demo Videos
-[Krish Shah](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/wiki/Krish's-Final-Project-Video)
-[Bhakti Ramani](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/wiki/Bhakti_Ramani_Final_Project_Video)
+- [Krish Shah](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/wiki/Krish's-Final-Project-Video)
+- [Bhakti Ramani](https://github.com/cu-ecen-aeld/final-project-BhaktiRamani/wiki/Bhakti_Ramani_Final_Project_Video)
 
 
 
