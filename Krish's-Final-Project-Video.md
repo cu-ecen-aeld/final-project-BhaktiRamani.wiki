@@ -4,14 +4,13 @@ This page provides an overview of Krish's contribution to the AESD Final Project
 
 # Video Outline
 
-See <TODO: insert link to video>
+[Link to Video](https://youtu.be/Cj-EHlCPbhc)
 
 The video demonstrates:
 
 * Project Description
 * System Overview
 * How is server back end setup?
-* How is the server front end setup? 
 * How is server initialized? 
 * How is buildroot image setup? 
 * Functional demonstration
