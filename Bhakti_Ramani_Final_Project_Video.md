@@ -13,7 +13,7 @@ The backend, written in Python, processes these inputs and synchronizes the coun
 
 - **Project Overview** – Demo the Pomodoro timer, explain features and tech stack (Python, Flask, LCD, Buzzer, Buildroot).  
 - **Hardware & Drivers** – Show the Raspberry Pi setup, LCD wiring, buzzer, and explain custom I2C driver code.  
-- **Integration & Testing** – Demonstrate how the web interface and hardware interact using Flask on Raspberry Pi OS.  
+- **Integration & Testing** – Demonstrate how the integration and testing of hardware was done with Raspberry Pi and Buildroot  
 - **Buildroot Deployment** – Show how the system runs on a minimal Buildroot image with all components integrated.
 
 
